@@ -15,7 +15,7 @@ Elle permet de gérer les plantes et de consulter la météo d'une ville.
 - LocalStorage
 
 ## Structure
-
+```
 FloraDesk/
 │
 ├── index.html
@@ -33,6 +33,7 @@ FloraDesk/
     ├── storage.js
     ├── ui.js
     └── weather.js
+```
 
 ## JavaScript Files
 
