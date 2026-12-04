@@ -24,6 +24,10 @@ FloraDesk/
 ├── README.md
 ├── .gitignore
 │
+├── assets/
+│   └── fonts/
+│       └── Mobalys.ttf
+│
 ├── css/
 │   └── style.css
 │
