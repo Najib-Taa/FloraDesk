@@ -15,7 +15,8 @@ Elle permet de gérer les plantes et de consulter la météo d'une ville.
 - LocalStorage
 
 ## Structure
-```
+
+```text
 FloraDesk/
 │
 ├── index.html
@@ -25,8 +26,15 @@ FloraDesk/
 ├── .gitignore
 │
 ├── assets/
-│   └── fonts/
-│       └── Mobalys.ttf
+│   ├── fonts/
+│   │   └── Mobalys.ttf
+│   │
+│   └── screenshots/
+│       ├── banner.png
+│       ├── dashboard.png
+│       ├── weather.png
+│       ├── inventory.png
+│       └── plant-form.png
 │
 ├── css/
 │   └── style.css
