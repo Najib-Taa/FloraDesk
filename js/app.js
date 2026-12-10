@@ -46,6 +46,8 @@ function displayInventory() {
 
     filteredPlants.sort((a, b) => {
         switch (sort) {
+            case "all":
+                return renderPlants(plants)
             case "name-asc":
                 return a.name.localeCompare(b.name);
 

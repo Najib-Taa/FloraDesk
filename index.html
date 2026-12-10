@@ -55,7 +55,7 @@
             <p class="eyebrow">MÉTÉO</p>
             <h2>Météo de la pépinière</h2>
 
-            <form id="weather-form">
+            <form id="weather-form" novalidate>
 
                 <label for="weather-city">Ville</label>
 
@@ -186,6 +186,7 @@
                 </label>
 
                 <select id="sort-select">
+                    <option value="all">Selectioner tous</option>   
                     <option value="name-asc">Nom : A à Z</option>
                     <option value="name-desc">Nom : Z à A</option>
                     <option value="price-asc">Prix : croissant</option>
@@ -199,8 +200,10 @@
             <p id="inventory-status" role="status" aria-live="polite"></p>
 
             <div id="plant-list" class="plant-grid"></div>
+        
 
         </section>
+        <button id="RED">changer la couleur</button>
 
     </main>
 

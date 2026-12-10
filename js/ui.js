@@ -108,3 +108,9 @@ export function renderCategories(plants) {
 
     categoryFilter.value = currentCategory;
 }
+
+
+const changeToRed = document.getElementById("RED");
+function returnCategories (plants, categorie) {
+    return plants.filter(categorie, )
+}
