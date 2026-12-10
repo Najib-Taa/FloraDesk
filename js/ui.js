@@ -110,7 +110,7 @@ export function renderCategories(plants) {
 }
 
 
-const changeToRed = document.getElementById("RED");
-function returnCategories (plants, categorie) {
-    return plants.filter(categorie, )
-}
+// const changeToRed = document.getElementById("RED");
+// function returnCategories (plants, categorie) {
+//     return plants.filter(categorie, )
+// }
