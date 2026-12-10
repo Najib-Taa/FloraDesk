@@ -503,5 +503,5 @@ Cette section présente les principales interfaces de FloraDesk.
 
 **Année :** 2026–2027
 
-**Slides :**https://canva.link/jdciw08dfuw5z69
+**Slides :** https://canva.link/jdciw08dfuw5z69
 
